@@ -1,0 +1,6 @@
+1. display: flex; - To order elements arrange side by side in web-designing concept.
+2. justify-content: center; (Or space-between) - To decide how the elements separate horizontal spaces.
+3. align-items: center; - To become there alignment vertically to the center.
+4. gap: 16px; - To give constant and fixed space between the contents or elements.
+5. flex: 1; - To make divide the horizontal space to the number of cards in equal position.
+

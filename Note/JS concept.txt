@@ -1,0 +1,15 @@
+1. const - It's the name of one constant variable for example btn.
+2. document - To call and communicate between js and html.
+3. .querySelector - To declare the html element by class name.
+4. .addEventListener(...) - It's waiting to get the user action on the element (event) it's listener when it's hear it call to action.
+5. "click" - This is one of the type of event type.
+6. () => {...} - arrow function - This one is the collection of rules when happen any thing of action on the event it's make action from this box.
+7. btn.textContent = "Clicked!"; - this is change the text to Clicked when clicked the button by user.
+
+	const btn = document.querySelector(".primary-btn");
+
+	btn.addEventListener("click", () => {
+	  btn.textContent = "Clicked!";
+	});
+
+
