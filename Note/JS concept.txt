@@ -2,14 +2,20 @@
 2. document - To call and communicate between js and html.
 3. .querySelector - To declare the html element by class name.
 4. .addEventListener(...) - It's waiting to get the user action on the element (event) it's listener when it's hear it call to action.
-5. "click" - This is one of the type of event type.
+5. "click" - This is one of the type of event type.Others are - "submit, input, change, keydown / keyup, mouseenter / mouseleave, scroll
 6. () => {...} - arrow function - This one is the collection of rules when happen any thing of action on the event it's make action from this box.
 7. btn.textContent = "Clicked!"; - this is change the text to Clicked when clicked the button by user.
 
-	const btn = document.querySelector(".primary-btn");
+		const btn = document.querySelector(".primary-btn");
 
-	btn.addEventListener("click", () => {
-	  btn.textContent = "Clicked!";
-	});
+		btn.addEventListener("click", () => {
+		btn.textContent = "Clicked!";
+		});
 
+
+/************    Lab 3.2    ************/
+
+8. event.preventDefault() - By default the <form> send from the browser it's automatically refresh, but this event is makes the browser just continue with out refresh.
+9. input.value - The user submin the form this property is take the value from the input. Others are - element.value, element.textContent, element.innerHTML, element.style, element.classList
+10. `Hello, ${name}!` (Template Literal) - (` - called backtickes) use this ${...} to get and collaborate variable with text and get the both ouput.
 
