@@ -19,3 +19,30 @@
 9. input.value - The user submin the form this property is take the value from the input. Others are - element.value, element.textContent, element.innerHTML, element.style, element.classList
 10. `Hello, ${name}!` (Template Literal) - (` - called backtickes) use this ${...} to get and collaborate variable with text and get the both ouput.
 
+
+/***********   Lab 3.3    ************/
+
+11. Use classList to add a change when a mouse click elements. The type of classList is - 
+	a) card.classList.add("highlight") - To add new class into the element.
+	b) card.classList.remove("highlight") - To remove class from the element.
+	c) card.classList.toggle("highlight") - It's visible after the user click the element and if it's click again it's remove again.
+	d) card.classList.contains("highlight") - It's response if it's has been a class true other else false.
+To rememeber easly use this concept -   document->element->.classList
+
+/*******    Lab 3.5   **********/
+1. Array is a variable that has been handle more than 1 values.
+2. topicList.innerHTML = "" - It's make the list item clear for the next step.
+3. topics.length - Use this one for count the length of the array.
+4. topicList.appendChild(li) - Use for add the new li element into the HTML.
+5. topicInput.value.trim() - This one is make clear if it's unwanted space in input value.
+6. newTopic !== "" - Make this one compare the input has no value not going to the next step.
+7. topics.push(newTopic) - If newTopic has a value push add into array last position as a new.
+8. topicInput.value = "" - This one is after adding the new text into the array make it clear the input area for the next input.
+9. renderTopics() - Show the new title into the html page.
+
+/*****   Lab 3.6    *****/
+1. Object ({...}) - We used this object to collect and organize more data's or property in one object for example one course properties - title, phase or level, completed or not competed and other informations into one object.
+2. In object we organize data's in this way key: value -> title: "Javascript Basics"
+3. To get the value we use dot notation(.) :- course.title is given us "Javascript Basics"
+4. If we say course.title = "HTML" the course title is changed to the new title HTML.
+ 

@@ -18,6 +18,12 @@ button {
     cursor: pointer;
 }
 
+input {
+    padding: 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    margin-right: 10px;
+}
 .primary-btn {
     background-color: #0f766e;
     color: #fff;
@@ -61,4 +67,21 @@ button {
 .highlight2 {
     border: 2px solid #013574;
     background-color: #bf446d;
+}
+
+.counter-box {
+    margin-top: 20px;
+    display:flex;
+    align-items:center;
+    gap: 12px;
+}
+
+#count-display {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/****  Lab 3.4   ****/
+.topic-box {
+    margin-top: 20px;
 }
