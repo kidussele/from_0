@@ -1,0 +1,9 @@
+Docker Commen Commands -
+1. docker pull (...) - To download existing images into my PC.
+2. docker images - To see downloaded images or list down.
+3. docker run (Write you want to run app) - To start the programm.
+4. docker ps - To see started, list and run images.
+5. docker run -d (Write you want to run app) - To see your application with ID running.
+6. docker stop (add the ID) - To close the image by ID.
+7. docker start by ID - To start the image with ID number.
+8. 
